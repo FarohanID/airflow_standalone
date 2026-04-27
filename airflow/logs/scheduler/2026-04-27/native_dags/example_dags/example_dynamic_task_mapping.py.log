@@ -1,0 +1,25 @@
+[2026-04-27T05:52:40.485+0000] {processor.py:161} INFO - Started process (PID=107) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2026-04-27T05:52:40.487+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dynamic_task_mapping.py for tasks to queue
+[2026-04-27T05:52:40.489+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:52:40.489+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2026-04-27T05:52:40.503+0000] {processor.py:840} INFO - DAG(s) 'example_dynamic_task_mapping' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2026-04-27T05:52:40.683+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:52:40.682+0000] {override.py:1829} INFO - Created Permission View: can read on DAG:example_dynamic_task_mapping
+[2026-04-27T05:52:40.718+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:52:40.717+0000] {override.py:1829} INFO - Created Permission View: can delete on DAG:example_dynamic_task_mapping
+[2026-04-27T05:52:40.747+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:52:40.747+0000] {override.py:1829} INFO - Created Permission View: can edit on DAG:example_dynamic_task_mapping
+[2026-04-27T05:52:40.748+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:52:40.748+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-04-27T05:52:40.768+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:52:40.768+0000] {dag.py:3118} INFO - Creating ORM DAG for example_dynamic_task_mapping
+[2026-04-27T05:52:40.782+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:52:40.782+0000] {dag.py:3954} INFO - Setting next_dagrun for example_dynamic_task_mapping to 2022-03-04 00:00:00+00:00, run_after=2022-03-05 00:00:00+00:00
+[2026-04-27T05:52:40.851+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dynamic_task_mapping.py took 0.376 seconds
+[2026-04-27T05:53:48.264+0000] {processor.py:161} INFO - Started process (PID=163) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2026-04-27T05:53:48.265+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dynamic_task_mapping.py for tasks to queue
+[2026-04-27T05:53:48.268+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:53:48.268+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2026-04-27T05:53:48.278+0000] {processor.py:840} INFO - DAG(s) 'example_dynamic_task_mapping' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2026-04-27T05:53:48.307+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:53:48.306+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-04-27T05:53:48.340+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:53:48.340+0000] {dag.py:3954} INFO - Setting next_dagrun for example_dynamic_task_mapping to 2022-03-04 00:00:00+00:00, run_after=2022-03-05 00:00:00+00:00
+[2026-04-27T05:53:48.429+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dynamic_task_mapping.py took 0.171 seconds
+[2026-04-27T05:54:50.736+0000] {processor.py:161} INFO - Started process (PID=217) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2026-04-27T05:54:50.737+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dynamic_task_mapping.py for tasks to queue
+[2026-04-27T05:54:50.740+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:54:50.739+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2026-04-27T05:54:50.749+0000] {processor.py:840} INFO - DAG(s) 'example_dynamic_task_mapping' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2026-04-27T05:54:50.780+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:54:50.780+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-04-27T05:54:50.810+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:54:50.810+0000] {dag.py:3954} INFO - Setting next_dagrun for example_dynamic_task_mapping to 2022-03-04 00:00:00+00:00, run_after=2022-03-05 00:00:00+00:00
+[2026-04-27T05:54:50.877+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dynamic_task_mapping.py took 0.147 seconds

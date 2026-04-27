@@ -1,0 +1,32 @@
+[2026-04-27T05:52:09.540+0000] {processor.py:161} INFO - Started process (PID=75) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_latest_only_with_trigger.py
+[2026-04-27T05:52:09.542+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_latest_only_with_trigger.py for tasks to queue
+[2026-04-27T05:52:09.544+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:52:09.544+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_latest_only_with_trigger.py
+[2026-04-27T05:52:09.553+0000] {processor.py:840} INFO - DAG(s) 'latest_only_with_trigger' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_latest_only_with_trigger.py
+[2026-04-27T05:52:09.743+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:52:09.742+0000] {override.py:1829} INFO - Created Permission View: can read on DAG:latest_only_with_trigger
+[2026-04-27T05:52:09.784+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:52:09.783+0000] {override.py:1829} INFO - Created Permission View: can delete on DAG:latest_only_with_trigger
+[2026-04-27T05:52:09.816+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:52:09.816+0000] {override.py:1829} INFO - Created Permission View: can edit on DAG:latest_only_with_trigger
+[2026-04-27T05:52:09.817+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:52:09.817+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-04-27T05:52:09.838+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:52:09.838+0000] {dag.py:3118} INFO - Creating ORM DAG for latest_only_with_trigger
+[2026-04-27T05:52:09.854+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:52:09.854+0000] {dag.py:3954} INFO - Setting next_dagrun for latest_only_with_trigger to 2026-04-27 00:00:00+00:00, run_after=2026-04-27 04:00:00+00:00
+[2026-04-27T05:52:09.917+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_latest_only_with_trigger.py took 0.382 seconds
+[2026-04-27T05:53:17.082+0000] {processor.py:161} INFO - Started process (PID=137) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_latest_only_with_trigger.py
+[2026-04-27T05:53:17.084+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_latest_only_with_trigger.py for tasks to queue
+[2026-04-27T05:53:17.086+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:53:17.086+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_latest_only_with_trigger.py
+[2026-04-27T05:53:17.093+0000] {processor.py:840} INFO - DAG(s) 'latest_only_with_trigger' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_latest_only_with_trigger.py
+[2026-04-27T05:53:17.122+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:53:17.122+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-04-27T05:53:17.154+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:53:17.153+0000] {dag.py:3954} INFO - Setting next_dagrun for latest_only_with_trigger to 2026-04-27 00:00:00+00:00, run_after=2026-04-27 04:00:00+00:00
+[2026-04-27T05:53:17.223+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_latest_only_with_trigger.py took 0.147 seconds
+[2026-04-27T05:54:18.565+0000] {processor.py:161} INFO - Started process (PID=190) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_latest_only_with_trigger.py
+[2026-04-27T05:54:18.567+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_latest_only_with_trigger.py for tasks to queue
+[2026-04-27T05:54:18.569+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:54:18.569+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_latest_only_with_trigger.py
+[2026-04-27T05:54:18.578+0000] {processor.py:840} INFO - DAG(s) 'latest_only_with_trigger' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_latest_only_with_trigger.py
+[2026-04-27T05:54:18.664+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:54:18.663+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-04-27T05:54:18.694+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:54:18.694+0000] {dag.py:3954} INFO - Setting next_dagrun for latest_only_with_trigger to 2026-04-27 00:00:00+00:00, run_after=2026-04-27 04:00:00+00:00
+[2026-04-27T05:54:18.761+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_latest_only_with_trigger.py took 0.203 seconds
+[2026-04-27T05:55:20.908+0000] {processor.py:161} INFO - Started process (PID=245) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_latest_only_with_trigger.py
+[2026-04-27T05:55:20.910+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_latest_only_with_trigger.py for tasks to queue
+[2026-04-27T05:55:20.912+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:55:20.911+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_latest_only_with_trigger.py
+[2026-04-27T05:55:20.917+0000] {processor.py:840} INFO - DAG(s) 'latest_only_with_trigger' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_latest_only_with_trigger.py
+[2026-04-27T05:55:20.949+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:55:20.948+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-04-27T05:55:20.991+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:55:20.990+0000] {dag.py:3954} INFO - Setting next_dagrun for latest_only_with_trigger to 2026-04-27 00:00:00+00:00, run_after=2026-04-27 04:00:00+00:00
+[2026-04-27T05:55:21.077+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_latest_only_with_trigger.py took 0.175 seconds

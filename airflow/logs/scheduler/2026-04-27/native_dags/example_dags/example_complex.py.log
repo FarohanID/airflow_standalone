@@ -1,0 +1,25 @@
+[2026-04-27T05:52:45.866+0000] {processor.py:161} INFO - Started process (PID=111) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-27T05:52:45.868+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-27T05:52:45.870+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:52:45.869+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-27T05:52:45.884+0000] {processor.py:840} INFO - DAG(s) 'example_complex' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-27T05:52:46.065+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:52:46.062+0000] {override.py:1829} INFO - Created Permission View: can read on DAG:example_complex
+[2026-04-27T05:52:46.104+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:52:46.104+0000] {override.py:1829} INFO - Created Permission View: can delete on DAG:example_complex
+[2026-04-27T05:52:46.136+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:52:46.135+0000] {override.py:1829} INFO - Created Permission View: can edit on DAG:example_complex
+[2026-04-27T05:52:46.137+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:52:46.137+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-04-27T05:52:46.155+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:52:46.155+0000] {dag.py:3118} INFO - Creating ORM DAG for example_complex
+[2026-04-27T05:52:46.156+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:52:46.156+0000] {dag.py:3954} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-27T05:52:46.221+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.360 seconds
+[2026-04-27T05:53:52.618+0000] {processor.py:161} INFO - Started process (PID=167) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-27T05:53:52.619+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-27T05:53:52.622+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:53:52.621+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-27T05:53:52.641+0000] {processor.py:840} INFO - DAG(s) 'example_complex' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-27T05:53:52.686+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:53:52.686+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-04-27T05:53:52.704+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:53:52.703+0000] {dag.py:3954} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-27T05:53:52.769+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.164 seconds
+[2026-04-27T05:54:55.948+0000] {processor.py:161} INFO - Started process (PID=222) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-27T05:54:55.949+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-27T05:54:55.951+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:54:55.951+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-27T05:54:55.965+0000] {processor.py:840} INFO - DAG(s) 'example_complex' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-27T05:54:56.022+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:54:56.021+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-04-27T05:54:56.042+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:54:56.042+0000] {dag.py:3954} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-27T05:54:56.127+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.189 seconds

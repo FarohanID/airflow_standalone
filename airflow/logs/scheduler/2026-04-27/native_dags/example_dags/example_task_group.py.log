@@ -1,0 +1,25 @@
+[2026-04-27T05:52:41.245+0000] {processor.py:161} INFO - Started process (PID=108) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-04-27T05:52:41.247+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-04-27T05:52:41.250+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:52:41.250+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-04-27T05:52:41.260+0000] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-04-27T05:52:41.421+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:52:41.420+0000] {override.py:1829} INFO - Created Permission View: can read on DAG:example_task_group
+[2026-04-27T05:52:41.457+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:52:41.457+0000] {override.py:1829} INFO - Created Permission View: can delete on DAG:example_task_group
+[2026-04-27T05:52:41.487+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:52:41.487+0000] {override.py:1829} INFO - Created Permission View: can edit on DAG:example_task_group
+[2026-04-27T05:52:41.488+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:52:41.488+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-04-27T05:52:41.510+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:52:41.509+0000] {dag.py:3118} INFO - Creating ORM DAG for example_task_group
+[2026-04-27T05:52:41.522+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:52:41.522+0000] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2026-04-26 00:00:00+00:00, run_after=2026-04-27 00:00:00+00:00
+[2026-04-27T05:52:41.594+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.355 seconds
+[2026-04-27T05:53:49.585+0000] {processor.py:161} INFO - Started process (PID=164) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-04-27T05:53:49.586+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-04-27T05:53:49.588+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:53:49.588+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-04-27T05:53:49.600+0000] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-04-27T05:53:49.634+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:53:49.634+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-04-27T05:53:49.669+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:53:49.668+0000] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2026-04-26 00:00:00+00:00, run_after=2026-04-27 00:00:00+00:00
+[2026-04-27T05:53:49.743+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.164 seconds
+[2026-04-27T05:54:52.043+0000] {processor.py:161} INFO - Started process (PID=218) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-04-27T05:54:52.044+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py for tasks to queue
+[2026-04-27T05:54:52.046+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:54:52.045+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-04-27T05:54:52.056+0000] {processor.py:840} INFO - DAG(s) 'example_task_group' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py
+[2026-04-27T05:54:52.087+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:54:52.087+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-04-27T05:54:52.117+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:54:52.117+0000] {dag.py:3954} INFO - Setting next_dagrun for example_task_group to 2026-04-26 00:00:00+00:00, run_after=2026-04-27 00:00:00+00:00
+[2026-04-27T05:54:52.184+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_task_group.py took 0.148 seconds

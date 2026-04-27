@@ -1,0 +1,25 @@
+[2026-04-27T05:52:26.358+0000] {processor.py:161} INFO - Started process (PID=97) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator_decorator.py
+[2026-04-27T05:52:26.360+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator_decorator.py for tasks to queue
+[2026-04-27T05:52:26.362+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:52:26.361+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator_decorator.py
+[2026-04-27T05:52:26.390+0000] {processor.py:840} INFO - DAG(s) 'example_branch_python_operator_decorator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator_decorator.py
+[2026-04-27T05:52:26.579+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:52:26.578+0000] {override.py:1829} INFO - Created Permission View: can read on DAG:example_branch_python_operator_decorator
+[2026-04-27T05:52:26.618+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:52:26.617+0000] {override.py:1829} INFO - Created Permission View: can delete on DAG:example_branch_python_operator_decorator
+[2026-04-27T05:52:26.653+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:52:26.652+0000] {override.py:1829} INFO - Created Permission View: can edit on DAG:example_branch_python_operator_decorator
+[2026-04-27T05:52:26.654+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:52:26.654+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-04-27T05:52:26.680+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:52:26.679+0000] {dag.py:3118} INFO - Creating ORM DAG for example_branch_python_operator_decorator
+[2026-04-27T05:52:26.697+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:52:26.697+0000] {dag.py:3954} INFO - Setting next_dagrun for example_branch_python_operator_decorator to 2026-04-26 00:00:00+00:00, run_after=2026-04-27 00:00:00+00:00
+[2026-04-27T05:52:26.766+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator_decorator.py took 0.415 seconds
+[2026-04-27T05:53:30.429+0000] {processor.py:161} INFO - Started process (PID=149) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator_decorator.py
+[2026-04-27T05:53:30.430+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator_decorator.py for tasks to queue
+[2026-04-27T05:53:30.433+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:53:30.432+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator_decorator.py
+[2026-04-27T05:53:30.456+0000] {processor.py:840} INFO - DAG(s) 'example_branch_python_operator_decorator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator_decorator.py
+[2026-04-27T05:53:30.506+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:53:30.506+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-04-27T05:53:30.555+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:53:30.555+0000] {dag.py:3954} INFO - Setting next_dagrun for example_branch_python_operator_decorator to 2026-04-26 00:00:00+00:00, run_after=2026-04-27 00:00:00+00:00
+[2026-04-27T05:53:30.643+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator_decorator.py took 0.220 seconds
+[2026-04-27T05:54:33.377+0000] {processor.py:161} INFO - Started process (PID=202) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator_decorator.py
+[2026-04-27T05:54:33.380+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator_decorator.py for tasks to queue
+[2026-04-27T05:54:33.385+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:54:33.384+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator_decorator.py
+[2026-04-27T05:54:33.417+0000] {processor.py:840} INFO - DAG(s) 'example_branch_python_operator_decorator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator_decorator.py
+[2026-04-27T05:54:33.457+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:54:33.457+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-04-27T05:54:33.495+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:54:33.494+0000] {dag.py:3954} INFO - Setting next_dagrun for example_branch_python_operator_decorator to 2026-04-26 00:00:00+00:00, run_after=2026-04-27 00:00:00+00:00
+[2026-04-27T05:54:33.645+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator_decorator.py took 0.276 seconds

@@ -1,0 +1,32 @@
+[2026-04-27T05:52:11.156+0000] {processor.py:161} INFO - Started process (PID=76) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-04-27T05:52:11.158+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-04-27T05:52:11.162+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:52:11.161+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-04-27T05:52:11.180+0000] {processor.py:840} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-04-27T05:52:11.414+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:52:11.413+0000] {override.py:1829} INFO - Created Permission View: can read on DAG:tutorial_taskflow_api
+[2026-04-27T05:52:11.452+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:52:11.452+0000] {override.py:1829} INFO - Created Permission View: can delete on DAG:tutorial_taskflow_api
+[2026-04-27T05:52:11.491+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:52:11.491+0000] {override.py:1829} INFO - Created Permission View: can edit on DAG:tutorial_taskflow_api
+[2026-04-27T05:52:11.493+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:52:11.493+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-04-27T05:52:11.523+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:52:11.523+0000] {dag.py:3118} INFO - Creating ORM DAG for tutorial_taskflow_api
+[2026-04-27T05:52:11.526+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:52:11.525+0000] {dag.py:3954} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-04-27T05:52:11.610+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.462 seconds
+[2026-04-27T05:53:17.860+0000] {processor.py:161} INFO - Started process (PID=138) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-04-27T05:53:17.862+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-04-27T05:53:17.865+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:53:17.864+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-04-27T05:53:17.881+0000] {processor.py:840} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-04-27T05:53:17.927+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:53:17.926+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-04-27T05:53:17.954+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:53:17.954+0000] {dag.py:3954} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-04-27T05:53:18.014+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.167 seconds
+[2026-04-27T05:54:19.974+0000] {processor.py:161} INFO - Started process (PID=191) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-04-27T05:54:19.975+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-04-27T05:54:19.979+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:54:19.978+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-04-27T05:54:19.986+0000] {processor.py:840} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-04-27T05:54:20.016+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:54:20.015+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-04-27T05:54:20.033+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:54:20.032+0000] {dag.py:3954} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-04-27T05:54:20.102+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.136 seconds
+[2026-04-27T05:55:22.399+0000] {processor.py:161} INFO - Started process (PID=246) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-04-27T05:55:22.402+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-04-27T05:55:22.406+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:55:22.405+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-04-27T05:55:22.425+0000] {processor.py:840} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-04-27T05:55:22.514+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:55:22.513+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-04-27T05:55:22.574+0000] {logging_mixin.py:188} INFO - [2026-04-27T05:55:22.573+0000] {dag.py:3954} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-04-27T05:55:22.660+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.274 seconds
