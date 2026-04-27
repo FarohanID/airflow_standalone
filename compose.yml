@@ -1,0 +1,13 @@
+version: '3'
+
+services:
+  airflow:
+    image: apache/airflow:2.9.2
+    ports:
+      - "8080:8080" 
+    environment:
+      - AIRFLOW__CORE__LOAD_EXAMPLES=True
+    volumes:
+      - ./airflow:/opt/airflow 
+    command: >
+      bash -c "rm -f /opt/airflow/airflow-webserver.pid && airflow standalone"
